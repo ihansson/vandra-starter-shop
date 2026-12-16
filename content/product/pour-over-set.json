@@ -1,0 +1,58 @@
+{
+  "_createdAt": "2026-12-16T20:25:28.593Z",
+  "_id": "pour-over-set",
+  "_type": "product",
+  "available": true,
+  "description": [
+    {
+      "_key": "k19",
+      "_type": "block",
+      "children": [
+        {
+          "_key": "k18",
+          "_type": "span",
+          "marks": [],
+          "text": "The dripper takes a size 02 paper filter and holds its heat while the water runs through. The carafe holds four cups."
+        }
+      ],
+      "markDefs": [],
+      "style": "normal"
+    },
+    {
+      "_key": "k1b",
+      "_type": "block",
+      "children": [
+        {
+          "_key": "k1a",
+          "_type": "span",
+          "marks": [],
+          "text": "Rinse the filter with hot water before adding the coffee, then pour in slow circles."
+        }
+      ],
+      "markDefs": [],
+      "style": "normal"
+    }
+  ],
+  "details": [
+    {
+      "_key": "k1h",
+      "label": "Holds",
+      "value": "600 ml"
+    },
+    {
+      "_key": "k1i",
+      "label": "Filters",
+      "value": "Size 02 cone"
+    }
+  ],
+  "images": [
+    {
+      "_key": "k1c",
+      "_ref": "01ma08g27ay85pnse24v9wd0gr"
+    }
+  ],
+  "price": 7800,
+  "slug": "pour-over-set",
+  "summary": "A stoneware dripper on a borosilicate carafe, with a cork collar.",
+  "title": "Pour-over Set"
+}

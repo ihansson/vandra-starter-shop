@@ -1,0 +1,22 @@
+node_modules/
+# Local drafts and cache. Drafts are never committed, so an unfinished page
+# cannot reach the live site.
+.vandra/
+*.log
+.DS_Store
+
+# Next.js
+.next/
+out/
+next-env.d.ts
+*.tsbuildinfo
+
+# Orders hold customers' names, emails and addresses. Never commit them.
+content/order/
+
+# Stripe keys and other secrets
+.env
+.env*.local
+
+# Written by next dev
+AGENTS.md

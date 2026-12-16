@@ -1,0 +1,82 @@
+{
+  "_createdAt": "2026-12-16T20:25:28.588Z",
+  "_id": "everyday-bowls",
+  "_type": "product",
+  "available": true,
+  "description": [
+    {
+      "_key": "kk",
+      "_type": "block",
+      "children": [
+        {
+          "_key": "kj",
+          "_type": "span",
+          "marks": [],
+          "text": "A rounded bowl with a gentle foot for porridge, ramen or a pile of fruit. The inside is glazed glossy and the outside left satin, so it is easy to hold when warm."
+        }
+      ],
+      "markDefs": [],
+      "style": "normal"
+    }
+  ],
+  "details": [
+    {
+      "_key": "kt",
+      "label": "Size",
+      "value": "15 cm across, 7 cm deep"
+    },
+    {
+      "_key": "ku",
+      "label": "Care",
+      "value": "Dishwasher and microwave safe"
+    }
+  ],
+  "images": [
+    {
+      "_key": "kl",
+      "_ref": "01ma08g26tbkyb4pqpz42mt4nc"
+    },
+    {
+      "_key": "km",
+      "_ref": "01ma08g26ygyvk4072tkzy6tny"
+    },
+    {
+      "_key": "kn",
+      "_ref": "01ma08g272sxap4qv32bktsx7n"
+    }
+  ],
+  "optionName": "Glaze",
+  "options": [
+    {
+      "_key": "kq",
+      "available": true,
+      "image": {
+        "_ref": "01ma08g26tbkyb4pqpz42mt4nc"
+      },
+      "label": "Oat",
+      "sku": "BWL-OAT"
+    },
+    {
+      "_key": "kr",
+      "available": false,
+      "image": {
+        "_ref": "01ma08g26ygyvk4072tkzy6tny"
+      },
+      "label": "Moss",
+      "sku": "BWL-MOS"
+    },
+    {
+      "_key": "ks",
+      "available": true,
+      "image": {
+        "_ref": "01ma08g272sxap4qv32bktsx7n"
+      },
+      "label": "Slate",
+      "sku": "BWL-SLA"
+    }
+  ],
+  "price": 4400,
+  "slug": "everyday-bowls",
+  "summary": "Deep enough for soup, wide enough for salad. Sold as a pair.",
+  "title": "Everyday Bowls, set of two"
+}

@@ -1,0 +1,156 @@
+{
+  "_createdAt": "2026-12-16T20:25:28.611Z",
+  "_id": "shipping-returns",
+  "_type": "page",
+  "body": [
+    {
+      "_key": "k4h",
+      "_type": "block",
+      "children": [
+        {
+          "_key": "k4g",
+          "_type": "span",
+          "marks": [],
+          "text": "Shipping"
+        }
+      ],
+      "markDefs": [],
+      "style": "h2"
+    },
+    {
+      "_key": "k4j",
+      "_type": "block",
+      "children": [
+        {
+          "_key": "k4i",
+          "_type": "span",
+          "marks": [],
+          "text": "Orders are packed in recycled paper and posted within two working days. Shipping is a flat $8, and free on orders of $120 or more."
+        }
+      ],
+      "markDefs": [],
+      "style": "normal"
+    },
+    {
+      "_key": "k4l",
+      "_type": "block",
+      "children": [
+        {
+          "_key": "k4k",
+          "_type": "span",
+          "marks": [],
+          "text": "United States and Canada: 3 to 6 working days"
+        }
+      ],
+      "level": 1,
+      "listItem": "bullet",
+      "markDefs": [],
+      "style": "normal"
+    },
+    {
+      "_key": "k4n",
+      "_type": "block",
+      "children": [
+        {
+          "_key": "k4m",
+          "_type": "span",
+          "marks": [],
+          "text": "United Kingdom and Europe: 4 to 8 working days"
+        }
+      ],
+      "level": 1,
+      "listItem": "bullet",
+      "markDefs": [],
+      "style": "normal"
+    },
+    {
+      "_key": "k4p",
+      "_type": "block",
+      "children": [
+        {
+          "_key": "k4o",
+          "_type": "span",
+          "marks": [],
+          "text": "Australia: 7 to 12 working days"
+        }
+      ],
+      "level": 1,
+      "listItem": "bullet",
+      "markDefs": [],
+      "style": "normal"
+    },
+    {
+      "_key": "k4r",
+      "_type": "block",
+      "children": [
+        {
+          "_key": "k4q",
+          "_type": "span",
+          "marks": [],
+          "text": "Returns"
+        }
+      ],
+      "markDefs": [],
+      "style": "h2"
+    },
+    {
+      "_key": "k4w",
+      "_type": "block",
+      "children": [
+        {
+          "_key": "k4s",
+          "_type": "span",
+          "marks": [],
+          "text": "If something is not right, send it back unused within 30 days for a full refund. Write to "
+        },
+        {
+          "_key": "k4u",
+          "_type": "span",
+          "marks": [
+            "k4t"
+          ],
+          "text": "hello@northfold.example"
+        },
+        {
+          "_key": "k4v",
+          "_type": "span",
+          "marks": [],
+          "text": " with your order number and we will send a label."
+        }
+      ],
+      "markDefs": [
+        {
+          "_key": "k4t",
+          "_type": "link",
+          "href": "mailto:hello@northfold.example"
+        }
+      ],
+      "style": "normal"
+    },
+    {
+      "_key": "k4z",
+      "_type": "block",
+      "children": [
+        {
+          "_key": "k4x",
+          "_type": "span",
+          "marks": [
+            "strong"
+          ],
+          "text": "Breakages: "
+        },
+        {
+          "_key": "k4y",
+          "_type": "span",
+          "marks": [],
+          "text": "if a piece arrives broken, send us a photo and we will replace it. There is no need to return it."
+        }
+      ],
+      "markDefs": [],
+      "style": "normal"
+    }
+  ],
+  "description": "Where we ship, what it costs and how to send something back.",
+  "slug": "shipping-returns",
+  "title": "Shipping and returns"
+}

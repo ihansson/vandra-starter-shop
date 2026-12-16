@@ -1,0 +1,82 @@
+{
+  "_createdAt": "2026-12-16T20:25:28.601Z",
+  "_id": "linen-napkins",
+  "_type": "product",
+  "available": true,
+  "description": [
+    {
+      "_key": "k2m",
+      "_type": "block",
+      "children": [
+        {
+          "_key": "k2l",
+          "_type": "span",
+          "marks": [],
+          "text": "Woven from European flax and stonewashed before they reach you, so they arrive soft and will not shrink further."
+        }
+      ],
+      "markDefs": [],
+      "style": "normal"
+    }
+  ],
+  "details": [
+    {
+      "_key": "k2v",
+      "label": "Size",
+      "value": "45 × 45 cm"
+    },
+    {
+      "_key": "k2w",
+      "label": "Care",
+      "value": "Machine wash warm, tumble dry low"
+    }
+  ],
+  "images": [
+    {
+      "_key": "k2n",
+      "_ref": "01ma08g27rmcb1y1tp70yh6yb0"
+    },
+    {
+      "_key": "k2o",
+      "_ref": "01ma08g27txq43yytwrf0exwvm"
+    },
+    {
+      "_key": "k2p",
+      "_ref": "01ma08g27vtgb1yp0qr16p59jb"
+    }
+  ],
+  "optionName": "Colour",
+  "options": [
+    {
+      "_key": "k2s",
+      "available": true,
+      "image": {
+        "_ref": "01ma08g27rmcb1y1tp70yh6yb0"
+      },
+      "label": "Natural",
+      "sku": "NAP-NAT"
+    },
+    {
+      "_key": "k2t",
+      "available": true,
+      "image": {
+        "_ref": "01ma08g27txq43yytwrf0exwvm"
+      },
+      "label": "Rust",
+      "sku": "NAP-RUS"
+    },
+    {
+      "_key": "k2u",
+      "available": true,
+      "image": {
+        "_ref": "01ma08g27vtgb1yp0qr16p59jb"
+      },
+      "label": "Indigo",
+      "sku": "NAP-IND"
+    }
+  ],
+  "price": 3600,
+  "slug": "linen-napkins",
+  "summary": "Stonewashed linen napkins that get softer every wash.",
+  "title": "Linen Napkins, set of four"
+}

@@ -1,0 +1,39 @@
+{
+  "_createdAt": "2026-12-16T20:25:28.603Z",
+  "_id": "table-runner",
+  "_type": "product",
+  "available": false,
+  "description": [
+    {
+      "_key": "k34",
+      "_type": "block",
+      "children": [
+        {
+          "_key": "k33",
+          "_type": "span",
+          "marks": [],
+          "text": "Long enough for a table of eight. Sold out for now: the next weave arrives in March."
+        }
+      ],
+      "markDefs": [],
+      "style": "normal"
+    }
+  ],
+  "details": [
+    {
+      "_key": "k38",
+      "label": "Size",
+      "value": "40 × 220 cm"
+    }
+  ],
+  "images": [
+    {
+      "_key": "k35",
+      "_ref": "01ma08g27zcs94fkh6pbvpxkrp"
+    }
+  ],
+  "price": 6400,
+  "slug": "table-runner",
+  "summary": "A long runner in natural linen with a hemstitched edge. Back in the spring.",
+  "title": "Linen Table Runner"
+}

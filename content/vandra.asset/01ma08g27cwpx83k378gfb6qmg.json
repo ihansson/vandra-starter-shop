@@ -1,0 +1,10 @@
+{
+  "_createdAt": "2026-12-16T20:25:28.556Z",
+  "_id": "01ma08g27cwpx83k378gfb6qmg",
+  "_type": "vandra.asset",
+  "alt": "A slate teapot with a cane handle and a small cup",
+  "filename": "teapot.jpg",
+  "hash": "sha256:de92460de589abaf1d17340e255320d40eef1518f1c8f151f6d16caff2bfdb25",
+  "mimeType": "image/jpeg",
+  "size": 41831
+}

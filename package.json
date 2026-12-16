@@ -1,0 +1,35 @@
+{
+  "name": "vandra-starter-shop",
+  "version": "0.0.0",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "dev": "next dev --port 3000",
+    "build": "vandra check && next build",
+    "start": "next start --port 3000",
+    "studio": "vandra dev",
+    "check": "vandra check",
+    "typecheck": "tsc --noEmit",
+    "test": "node --test 'test/*.test.ts'",
+    "publish": "vandra publish"
+  },
+  "dependencies": {
+    "@portabletext/react": "^8.0.2",
+    "@vandra/assets-fs": "link:../vandra-cms/packages/assets-fs",
+    "@vandra/client": "link:../vandra-cms/packages/client",
+    "@vandra/preview": "link:../vandra-cms/packages/preview",
+    "@vandra/store-fs": "link:../vandra-cms/packages/store-fs",
+    "next": "^16.5.1",
+    "react": "^19.3.1",
+    "react-dom": "^19.3.1",
+    "stripe": "^23.3.0",
+    "vandra": "link:../vandra-cms/packages/vandra"
+  },
+  "devDependencies": {
+    "@types/node": "^24.0.0",
+    "@types/react": "^19.3.3",
+    "@types/react-dom": "^19.3.0",
+    "@vandra/studio": "link:../vandra-cms/packages/studio",
+    "typescript": "^5.9.3"
+  }
+}

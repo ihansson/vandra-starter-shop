@@ -1,0 +1,45 @@
+{
+  "_createdAt": "2026-12-16T20:25:28.590Z",
+  "_id": "dinner-plate",
+  "_type": "product",
+  "available": true,
+  "compareAtPrice": 4600,
+  "description": [
+    {
+      "_key": "kw",
+      "_type": "block",
+      "children": [
+        {
+          "_key": "kv",
+          "_type": "span",
+          "marks": [],
+          "text": "Rolled flat, cut round and pressed over a mould, so every plate in a stack sits snug on the next. The low rim keeps sauce on the plate without getting in the way of the knife."
+        }
+      ],
+      "markDefs": [],
+      "style": "normal"
+    }
+  ],
+  "details": [
+    {
+      "_key": "k10",
+      "label": "Size",
+      "value": "27 cm across"
+    },
+    {
+      "_key": "k11",
+      "label": "Care",
+      "value": "Dishwasher safe"
+    }
+  ],
+  "images": [
+    {
+      "_key": "kx",
+      "_ref": "01ma08g27632xq608299anmm90"
+    }
+  ],
+  "price": 3800,
+  "slug": "dinner-plate",
+  "summary": "A wide, low-rimmed plate in our chalk glaze. On sale while this firing lasts.",
+  "title": "Chalk Dinner Plate"
+}

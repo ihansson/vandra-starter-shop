@@ -1,0 +1,25 @@
+{
+  "_createdAt": "2026-12-16T20:25:28.607Z",
+  "_id": "kitchen-linen",
+  "_type": "collection",
+  "description": "Napkins, towels and runners in stonewashed linen.",
+  "image": {
+    "_ref": "01ma08g2859sdpe765h8ztvdr9"
+  },
+  "products": [
+    {
+      "_key": "k3j",
+      "_ref": "linen-napkins"
+    },
+    {
+      "_key": "k3k",
+      "_ref": "tea-towel"
+    },
+    {
+      "_key": "k3l",
+      "_ref": "table-runner"
+    }
+  ],
+  "slug": "kitchen-linen",
+  "title": "Kitchen linen"
+}

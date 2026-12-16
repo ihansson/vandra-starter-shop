@@ -1,0 +1,37 @@
+{
+  "_createdAt": "2026-12-16T20:25:28.605Z",
+  "_id": "tableware",
+  "_type": "collection",
+  "description": "Mugs, bowls and plates for every day, thrown and glazed in our studio.",
+  "image": {
+    "_ref": "01ma08g282sfxxdjymembabd82"
+  },
+  "products": [
+    {
+      "_key": "k39",
+      "_ref": "stoneware-mug"
+    },
+    {
+      "_key": "k3a",
+      "_ref": "everyday-bowls"
+    },
+    {
+      "_key": "k3b",
+      "_ref": "dinner-plate"
+    },
+    {
+      "_key": "k3c",
+      "_ref": "serving-bowl"
+    },
+    {
+      "_key": "k3d",
+      "_ref": "pour-over-set"
+    },
+    {
+      "_key": "k3e",
+      "_ref": "slate-teapot"
+    }
+  ],
+  "slug": "tableware",
+  "title": "Tableware"
+}

@@ -1,0 +1,40 @@
+{
+  "_createdAt": "2026-12-16T20:25:28.598Z",
+  "_id": "round-vase",
+  "_type": "product",
+  "available": true,
+  "compareAtPrice": 8800,
+  "description": [
+    {
+      "_key": "k25",
+      "_type": "block",
+      "children": [
+        {
+          "_key": "k24",
+          "_type": "span",
+          "marks": [],
+          "text": "A wide belly and a small mouth, so a loose handful of stems falls open by itself."
+        }
+      ],
+      "markDefs": [],
+      "style": "normal"
+    }
+  ],
+  "details": [
+    {
+      "_key": "k29",
+      "label": "Size",
+      "value": "22 cm tall, 19 cm across"
+    }
+  ],
+  "images": [
+    {
+      "_key": "k26",
+      "_ref": "01ma08g27jnwn2qwhsb2ys0ejk"
+    }
+  ],
+  "price": 7200,
+  "slug": "round-vase",
+  "summary": "A full, round vase in moss green.",
+  "title": "Round Moss Vase"
+}

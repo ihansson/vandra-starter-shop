@@ -1,0 +1,134 @@
+{
+  "_createdAt": "2026-12-16T20:25:28.612Z",
+  "_id": "care",
+  "_type": "page",
+  "body": [
+    {
+      "_key": "k5l",
+      "_type": "block",
+      "children": [
+        {
+          "_key": "k5k",
+          "_type": "span",
+          "marks": [],
+          "text": "Stoneware"
+        }
+      ],
+      "markDefs": [],
+      "style": "h2"
+    },
+    {
+      "_key": "k5n",
+      "_type": "block",
+      "children": [
+        {
+          "_key": "k5m",
+          "_type": "span",
+          "marks": [],
+          "text": "Dishwasher and microwave safe, unless the product says otherwise."
+        }
+      ],
+      "level": 1,
+      "listItem": "bullet",
+      "markDefs": [],
+      "style": "normal"
+    },
+    {
+      "_key": "k5p",
+      "_type": "block",
+      "children": [
+        {
+          "_key": "k5o",
+          "_type": "span",
+          "marks": [],
+          "text": "Avoid sudden changes in temperature: do not move a piece from the fridge into a hot oven."
+        }
+      ],
+      "level": 1,
+      "listItem": "bullet",
+      "markDefs": [],
+      "style": "normal"
+    },
+    {
+      "_key": "k5r",
+      "_type": "block",
+      "children": [
+        {
+          "_key": "k5q",
+          "_type": "span",
+          "marks": [],
+          "text": "The raw clay foot can mark a table. A felt pad or a quick rub with fine sandpaper softens it."
+        }
+      ],
+      "level": 1,
+      "listItem": "bullet",
+      "markDefs": [],
+      "style": "normal"
+    },
+    {
+      "_key": "k5t",
+      "_type": "block",
+      "children": [
+        {
+          "_key": "k5s",
+          "_type": "span",
+          "marks": [],
+          "text": "Linen"
+        }
+      ],
+      "markDefs": [],
+      "style": "h2"
+    },
+    {
+      "_key": "k5v",
+      "_type": "block",
+      "children": [
+        {
+          "_key": "k5u",
+          "_type": "span",
+          "marks": [],
+          "text": "Wash warm with like colours. Linen softens with every wash."
+        }
+      ],
+      "level": 1,
+      "listItem": "bullet",
+      "markDefs": [],
+      "style": "normal"
+    },
+    {
+      "_key": "k5x",
+      "_type": "block",
+      "children": [
+        {
+          "_key": "k5w",
+          "_type": "span",
+          "marks": [],
+          "text": "Tumble dry low, or line dry and shake out while damp."
+        }
+      ],
+      "level": 1,
+      "listItem": "bullet",
+      "markDefs": [],
+      "style": "normal"
+    },
+    {
+      "_key": "k5z",
+      "_type": "block",
+      "children": [
+        {
+          "_key": "k5y",
+          "_type": "span",
+          "marks": [],
+          "text": "Iron while slightly damp if you like it crisp, or not at all if you like it relaxed."
+        }
+      ],
+      "level": 1,
+      "listItem": "bullet",
+      "markDefs": [],
+      "style": "normal"
+    }
+  ],
+  "description": "How to look after stoneware and linen so they last.",
+  "slug": "care",
+  "title": "Care guide"
+}

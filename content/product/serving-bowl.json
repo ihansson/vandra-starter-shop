@@ -1,0 +1,39 @@
+{
+  "_createdAt": "2026-12-16T20:25:28.591Z",
+  "_id": "serving-bowl",
+  "_type": "product",
+  "available": true,
+  "description": [
+    {
+      "_key": "k13",
+      "_type": "block",
+      "children": [
+        {
+          "_key": "k12",
+          "_type": "span",
+          "marks": [],
+          "text": "Big enough for a salad for six, and handsome enough to leave out with lemons in it between meals."
+        }
+      ],
+      "markDefs": [],
+      "style": "normal"
+    }
+  ],
+  "details": [
+    {
+      "_key": "k17",
+      "label": "Size",
+      "value": "30 cm across, 11 cm deep"
+    }
+  ],
+  "images": [
+    {
+      "_key": "k14",
+      "_ref": "01ma08g278cjetmyet0v9efg5c"
+    }
+  ],
+  "price": 6800,
+  "slug": "serving-bowl",
+  "summary": "A generous bowl for the middle of the table.",
+  "title": "Wide Serving Bowl"
+}

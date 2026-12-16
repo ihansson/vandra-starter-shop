@@ -1,0 +1,94 @@
+{
+  "_createdAt": "2026-12-16T20:25:28.610Z",
+  "_id": "about",
+  "_type": "page",
+  "body": [
+    {
+      "_key": "k3t",
+      "_type": "block",
+      "children": [
+        {
+          "_key": "k3s",
+          "_type": "span",
+          "marks": [],
+          "text": "Northfold is a two-wheel pottery and a small linen shop. We make a few things well, in batches small enough that we know each one has been looked at twice."
+        }
+      ],
+      "markDefs": [],
+      "style": "normal"
+    },
+    {
+      "_key": "k3v",
+      "_type": "block",
+      "children": [
+        {
+          "_key": "k3u",
+          "_type": "span",
+          "marks": [],
+          "text": "How we work"
+        }
+      ],
+      "markDefs": [],
+      "style": "h2"
+    },
+    {
+      "_key": "k3x",
+      "_type": "block",
+      "children": [
+        {
+          "_key": "k3w",
+          "_type": "span",
+          "marks": [],
+          "text": "Every piece of stoneware is thrown or pressed by hand, bisque fired, glazed by dipping and fired again to 1240 °C. That makes it hard-wearing enough for the dishwasher and dense enough that it will not take on water."
+        }
+      ],
+      "markDefs": [],
+      "style": "normal"
+    },
+    {
+      "_key": "k3z",
+      "_type": "block",
+      "children": [
+        {
+          "_key": "k3y",
+          "_type": "span",
+          "marks": [],
+          "text": "Our linen is woven from European flax and stonewashed before it is cut, so it arrives soft and keeps its size."
+        }
+      ],
+      "markDefs": [],
+      "style": "normal"
+    },
+    {
+      "_key": "k41",
+      "_type": "block",
+      "children": [
+        {
+          "_key": "k40",
+          "_type": "span",
+          "marks": [],
+          "text": "Visit"
+        }
+      ],
+      "markDefs": [],
+      "style": "h2"
+    },
+    {
+      "_key": "k43",
+      "_type": "block",
+      "children": [
+        {
+          "_key": "k42",
+          "_type": "span",
+          "marks": [],
+          "text": "The studio is open on the first Saturday of every month, from 10 until 4. Seconds are on a table by the door."
+        }
+      ],
+      "markDefs": [],
+      "style": "normal"
+    }
+  ],
+  "description": "A small studio making stoneware and linen for the kitchen table.",
+  "slug": "about",
+  "title": "About Northfold"
+}

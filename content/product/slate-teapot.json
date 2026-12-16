@@ -1,0 +1,44 @@
+{
+  "_createdAt": "2026-12-16T20:25:28.594Z",
+  "_id": "slate-teapot",
+  "_type": "product",
+  "available": true,
+  "description": [
+    {
+      "_key": "k1k",
+      "_type": "block",
+      "children": [
+        {
+          "_key": "k1j",
+          "_type": "span",
+          "marks": [],
+          "text": "Holds tea for three. The strainer is pierced into the clay behind the spout, so loose leaves stay in the pot."
+        }
+      ],
+      "markDefs": [],
+      "style": "normal"
+    }
+  ],
+  "details": [
+    {
+      "_key": "k1o",
+      "label": "Holds",
+      "value": "900 ml"
+    },
+    {
+      "_key": "k1p",
+      "label": "Care",
+      "value": "Hand wash. Keep the cane handle dry."
+    }
+  ],
+  "images": [
+    {
+      "_key": "k1l",
+      "_ref": "01ma08g27cwpx83k378gfb6qmg"
+    }
+  ],
+  "price": 9600,
+  "slug": "slate-teapot",
+  "summary": "A round teapot with a cane handle and a built-in strainer.",
+  "title": "Slate Teapot"
+}

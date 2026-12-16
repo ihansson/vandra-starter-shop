@@ -1,0 +1,39 @@
+{
+  "_createdAt": "2026-12-16T20:25:28.602Z",
+  "_id": "tea-towel",
+  "_type": "product",
+  "available": true,
+  "description": [
+    {
+      "_key": "k2y",
+      "_type": "block",
+      "children": [
+        {
+          "_key": "k2x",
+          "_type": "span",
+          "marks": [],
+          "text": "Cotton and linen in a deep waffle weave that dries a glass without leaving lint behind."
+        }
+      ],
+      "markDefs": [],
+      "style": "normal"
+    }
+  ],
+  "details": [
+    {
+      "_key": "k32",
+      "label": "Size",
+      "value": "50 × 70 cm"
+    }
+  ],
+  "images": [
+    {
+      "_key": "k2z",
+      "_ref": "01ma08g27x2cs9jkbd44naqks3"
+    }
+  ],
+  "price": 1800,
+  "slug": "tea-towel",
+  "summary": "A thirsty waffle-weave towel with a hanging loop.",
+  "title": "Waffle Tea Towel"
+}

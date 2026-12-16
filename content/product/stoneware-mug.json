@@ -1,0 +1,105 @@
+{
+  "_createdAt": "2026-12-16T20:25:28.585Z",
+  "_id": "stoneware-mug",
+  "_type": "product",
+  "available": true,
+  "description": [
+    {
+      "_key": "k2",
+      "_type": "block",
+      "children": [
+        {
+          "_key": "k1",
+          "_type": "span",
+          "marks": [],
+          "text": "Our everyday mug, thrown on the wheel and trimmed with a raw foot so it sits steady on the table. The handle takes three fingers and the rim is rolled thin for drinking."
+        }
+      ],
+      "markDefs": [],
+      "style": "normal"
+    },
+    {
+      "_key": "k4",
+      "_type": "block",
+      "children": [
+        {
+          "_key": "k3",
+          "_type": "span",
+          "marks": [],
+          "text": "Each one is dipped by hand, so the speckle and the line where the glaze stops vary from mug to mug."
+        }
+      ],
+      "markDefs": [],
+      "style": "normal"
+    }
+  ],
+  "details": [
+    {
+      "_key": "kg",
+      "label": "Holds",
+      "value": "350 ml"
+    },
+    {
+      "_key": "kh",
+      "label": "Size",
+      "value": "9 cm tall, 8.5 cm across"
+    },
+    {
+      "_key": "ki",
+      "label": "Care",
+      "value": "Dishwasher and microwave safe"
+    }
+  ],
+  "images": [
+    {
+      "_key": "k5",
+      "_ref": "01ma08g26m5eh1d3pyaachhs5d"
+    },
+    {
+      "_key": "k6",
+      "_ref": "01ma08g26w3f44qta1rastg2md"
+    },
+    {
+      "_key": "k7",
+      "_ref": "01ma08g270cf06fah3yzrnsa9s"
+    },
+    {
+      "_key": "k8",
+      "_ref": "01ma08g2740ga3v9tbpnry3hk3"
+    }
+  ],
+  "optionName": "Glaze",
+  "options": [
+    {
+      "_key": "kd",
+      "available": true,
+      "image": {
+        "_ref": "01ma08g26m5eh1d3pyaachhs5d"
+      },
+      "label": "Oat",
+      "sku": "MUG-OAT"
+    },
+    {
+      "_key": "ke",
+      "available": true,
+      "image": {
+        "_ref": "01ma08g26w3f44qta1rastg2md"
+      },
+      "label": "Moss",
+      "sku": "MUG-MOS"
+    },
+    {
+      "_key": "kf",
+      "available": true,
+      "image": {
+        "_ref": "01ma08g270cf06fah3yzrnsa9s"
+      },
+      "label": "Slate",
+      "sku": "MUG-SLA"
+    }
+  ],
+  "price": 3200,
+  "slug": "stoneware-mug",
+  "summary": "A straight-sided mug that holds a proper cup, thrown by hand and glazed in three colours.",
+  "title": "Stoneware Mug"
+}

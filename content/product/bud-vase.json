@@ -1,0 +1,54 @@
+{
+  "_createdAt": "2026-12-16T20:25:28.595Z",
+  "_id": "bud-vase",
+  "_type": "product",
+  "available": true,
+  "description": [
+    {
+      "_key": "k1r",
+      "_type": "block",
+      "children": [
+        {
+          "_key": "k1q",
+          "_type": "span",
+          "marks": [],
+          "text": "Narrow at the neck so one stem stands up straight. Glazed inside so it holds water."
+        }
+      ],
+      "markDefs": [],
+      "style": "normal"
+    }
+  ],
+  "details": [
+    {
+      "_key": "k1x",
+      "label": "Size",
+      "value": "14 cm tall"
+    }
+  ],
+  "images": [
+    {
+      "_key": "k1s",
+      "_ref": "01ma08g27e38rsaa4enyag03jp"
+    }
+  ],
+  "optionName": "Glaze",
+  "options": [
+    {
+      "_key": "k1v",
+      "available": true,
+      "label": "Clay",
+      "sku": "BUD-CLA"
+    },
+    {
+      "_key": "k1w",
+      "available": true,
+      "label": "Oat",
+      "sku": "BUD-OAT"
+    }
+  ],
+  "price": 2800,
+  "slug": "bud-vase",
+  "summary": "A small vase for a single stem from the garden.",
+  "title": "Bud Vase"
+}

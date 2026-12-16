@@ -1,0 +1,37 @@
+{
+  "_createdAt": "2026-12-16T20:25:28.608Z",
+  "_id": "gifts",
+  "_type": "collection",
+  "description": "Small things that are easy to wrap and hard to get wrong.",
+  "image": {
+    "_ref": "01ma08g287efwk107y01bh8ymt"
+  },
+  "products": [
+    {
+      "_key": "k3m",
+      "_ref": "bud-vase"
+    },
+    {
+      "_key": "k3n",
+      "_ref": "stoneware-mug"
+    },
+    {
+      "_key": "k3o",
+      "_ref": "linen-napkins"
+    },
+    {
+      "_key": "k3p",
+      "_ref": "tea-towel"
+    },
+    {
+      "_key": "k3q",
+      "_ref": "everyday-bowls"
+    },
+    {
+      "_key": "k3r",
+      "_ref": "dinner-plate"
+    }
+  ],
+  "slug": "gifts",
+  "title": "Gifts under $50"
+}

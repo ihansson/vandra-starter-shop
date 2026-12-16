@@ -1,0 +1,39 @@
+{
+  "_createdAt": "2026-12-16T20:25:28.596Z",
+  "_id": "ridge-vase",
+  "_type": "product",
+  "available": true,
+  "description": [
+    {
+      "_key": "k1z",
+      "_type": "block",
+      "children": [
+        {
+          "_key": "k1y",
+          "_type": "span",
+          "marks": [],
+          "text": "Each ridge is cut by hand with a loop tool. Tall enough for branches of eucalyptus or a few stems of delphinium."
+        }
+      ],
+      "markDefs": [],
+      "style": "normal"
+    }
+  ],
+  "details": [
+    {
+      "_key": "k23",
+      "label": "Size",
+      "value": "32 cm tall"
+    }
+  ],
+  "images": [
+    {
+      "_key": "k20",
+      "_ref": "01ma08g27gv8v1xbgrs5fnaq3y"
+    }
+  ],
+  "price": 8400,
+  "slug": "ridge-vase",
+  "summary": "A tall vase with fine ridges carved while the clay is leather-hard.",
+  "title": "Tall Ridge Vase"
+}

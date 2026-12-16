@@ -1,0 +1,77 @@
+{
+  "_createdAt": "2026-12-16T20:25:28.614Z",
+  "_id": "settings",
+  "_type": "settings",
+  "announcement": "Free shipping on orders over $120",
+  "currency": "usd",
+  "description": "Stoneware and linen for the kitchen table, made in small batches.",
+  "featured": [
+    {
+      "_key": "k6g",
+      "_ref": "tableware"
+    },
+    {
+      "_key": "k6h",
+      "_ref": "vases-planters"
+    }
+  ],
+  "footer": [
+    {
+      "_key": "k6m",
+      "_ref": "about"
+    },
+    {
+      "_key": "k6n",
+      "_ref": "shipping-returns"
+    },
+    {
+      "_key": "k6o",
+      "_ref": "care"
+    }
+  ],
+  "hero": {
+    "collection": {
+      "_ref": "tableware"
+    },
+    "eyebrow": "The winter firing",
+    "heading": "Stoneware for slow mornings",
+    "image": {
+      "_ref": "01ma08g281nz295x816x60h7p5"
+    },
+    "lead": "Mugs, bowls and vases thrown by hand in small batches, with linen to match."
+  },
+  "navigation": [
+    {
+      "_key": "k6i",
+      "_ref": "tableware"
+    },
+    {
+      "_key": "k6j",
+      "_ref": "vases-planters"
+    },
+    {
+      "_key": "k6k",
+      "_ref": "kitchen-linen"
+    },
+    {
+      "_key": "k6l",
+      "_ref": "about"
+    }
+  ],
+  "shipping": {
+    "countries": [
+      "US",
+      "CA",
+      "GB",
+      "IE",
+      "SE",
+      "DE",
+      "FR",
+      "NL",
+      "AU"
+    ],
+    "freeOver": 12000,
+    "rate": 800
+  },
+  "title": "Northfold"
+}

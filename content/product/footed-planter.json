@@ -1,0 +1,77 @@
+{
+  "_createdAt": "2026-12-16T20:25:28.599Z",
+  "_id": "footed-planter",
+  "_type": "product",
+  "available": true,
+  "description": [
+    {
+      "_key": "k2b",
+      "_type": "block",
+      "children": [
+        {
+          "_key": "k2a",
+          "_type": "span",
+          "marks": [],
+          "text": "Fits a nursery pot up to 15 cm. Leave the cork in for a saucer-free shelf, or take it out and stand the planter in the sink to water."
+        }
+      ],
+      "markDefs": [],
+      "style": "normal"
+    }
+  ],
+  "details": [
+    {
+      "_key": "k2k",
+      "label": "Size",
+      "value": "18 cm across, 16 cm tall"
+    }
+  ],
+  "images": [
+    {
+      "_key": "k2c",
+      "_ref": "01ma08g27k263wx1f76yv9c0h8"
+    },
+    {
+      "_key": "k2d",
+      "_ref": "01ma08g27nt71n0m6zp9cx4zj0"
+    },
+    {
+      "_key": "k2e",
+      "_ref": "01ma08g27pjtcf4fycvpby6kz8"
+    }
+  ],
+  "optionName": "Glaze",
+  "options": [
+    {
+      "_key": "k2h",
+      "available": true,
+      "image": {
+        "_ref": "01ma08g27k263wx1f76yv9c0h8"
+      },
+      "label": "Clay",
+      "sku": "PLT-CLA"
+    },
+    {
+      "_key": "k2i",
+      "available": true,
+      "image": {
+        "_ref": "01ma08g27nt71n0m6zp9cx4zj0"
+      },
+      "label": "Chalk",
+      "sku": "PLT-CHA"
+    },
+    {
+      "_key": "k2j",
+      "available": false,
+      "image": {
+        "_ref": "01ma08g27pjtcf4fycvpby6kz8"
+      },
+      "label": "Slate",
+      "sku": "PLT-SLA"
+    }
+  ],
+  "price": 5800,
+  "slug": "footed-planter",
+  "summary": "A planter on a raised foot, with a drainage hole and a cork plug.",
+  "title": "Footed Planter"
+}
