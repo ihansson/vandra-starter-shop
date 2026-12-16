@@ -56,7 +56,7 @@ export default async function RootLayout({ children }: { children: ReactNode }) 
                 ))}
               </nav>
               <p className="muted small">
-                Content managed with <a href="https://github.com/vandra-cms/vandra">Vandra</a>. Payments by Stripe.
+                Content managed with <a href="https://github.com/ihansson/vandra">Vandra</a>. Payments by Stripe.
               </p>
             </div>
           </footer>

@@ -1,6 +1,6 @@
 # Vandra shop starter
 
-An online shop whose catalogue lives in this repository, edited with [Vandra](https://github.com/vandra-cms/vandra), with checkout by [Stripe](https://stripe.com). Products, collections, pages and settings are JSON files in `content/`. The cart lives in the browser, Stripe Checkout takes the payment, and a webhook writes each paid order into Vandra, where the team sees it in the Studio.
+An online shop whose catalogue lives in this repository, edited with [Vandra](https://github.com/ihansson/vandra), with checkout by [Stripe](https://stripe.com). Products, collections, pages and settings are JSON files in `content/`. The cart lives in the browser, Stripe Checkout takes the payment, and a webhook writes each paid order into Vandra, where the team sees it in the Studio.
 
 It runs without a Stripe account: until you add your keys, the cart places demo orders that take no payment, so you can try the whole flow first.
 
@@ -18,7 +18,7 @@ pnpm dev      # the shop on http://localhost:3000, in a second terminal
 
 Open the shop, add something to the cart and press **Place demo order**. The order appears in the Studio under **Sales → Order**.
 
-> Vandra is not on npm yet. `package.json` links the Vandra packages from a checkout of the Vandra repository next to this folder (`../vandra-cms`), and `next.config.ts` sets `turbopack.root` to the folder holding both. Clone Vandra there and run `pnpm install && pnpm build` in it first.
+> Vandra is not on npm yet. `package.json` links the Vandra packages from a checkout of the Vandra repository next to this folder (`../vandra-cms`), and `next.config.ts` sets `turbopack.root` to the folder holding both. Clone Vandra there with `git clone https://github.com/ihansson/vandra vandra-cms` and run `pnpm install && pnpm build` in it first. Once Vandra is published, the `link:` lines become ordinary versions.
 
 ## Turn on Stripe (test mode)
 
