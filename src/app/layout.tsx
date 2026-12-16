@@ -24,6 +24,9 @@ export default async function RootLayout({ children }: { children: ReactNode }) 
               <VandraPreview server={vandraUrl} />
             </>
           ) : null}
+          <p className="beta">
+            <strong>Beta</strong> This shop is a starter kit in progress, not for production use. No real payments.
+          </p>
           {settings?.announcement ? <p className="announcement">{settings.announcement}</p> : null}
           <header className="site-header">
             <div className="wrap header-inner">

@@ -1,4 +1,6 @@
-# Vandra shop starter
+# Vandra shop starter (beta)
+
+> **Beta, in progress: not for production use.** This starter shows how a shop can be built on Vandra and Stripe, but it has not been through real payments and its orders are not yet stored safely on serverless hosts (see [Orders in production](#orders-in-production)). Use it to try things out, not to take real money.
 
 An online shop whose catalogue lives in this repository, edited with [Vandra](https://github.com/ihansson/vandra), with checkout by [Stripe](https://stripe.com). Products, collections, pages and settings are JSON files in `content/`. The cart lives in the browser, Stripe Checkout takes the payment, and a webhook writes each paid order into Vandra, where the team sees it in the Studio.
 
